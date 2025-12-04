@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beautiful Sorry Button</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 30px 0 120px;  /* 👈 ADDED bottom padding so text never covers button */
+            background: linear-gradient(135deg, #4f46e5, #9333ea);
+            font-family: Arial, Helvetica, sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* FIXED BUTTON */
+        button {
+            position: fixed;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            
+            padding: 15px 40px;
+            font-size: 20px;
+            font-weight: bold;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            color: white;
+            background: linear-gradient(45deg, #ff0080, #ff8c00);
+            box-shadow: 0px 8px 20px rgba(0,0,0,0.3);
+            transition: transform 0.15s ease, box-shadow 0.3s ease;
+            z-index: 9999; /* Ensures button is always on top */
+        }
+
+        button:hover {
+            transform: translateX(-50%) scale(1.1);
+            box-shadow: 0px 10px 30px rgba(0,0,0,0.4);
+        }
+
+        button:active {
+            transform: translateX(-50%) scale(0.95);
+        }
+
+        p {
+            font-size: 26px;
+            font-weight: bold;
+            color: white;
+            margin-top: 20px;
+            text-align: center;
+
+            opacity: 0;
+            transform: translateY(30px);
+            filter: blur(5px);
+            animation: fadeUp 0.8s forwards ease-out;
+        }
+
+        @keyframes fadeUp {
+            0% {
+                opacity: 0;
+                transform: translateY(30px);
+                filter: blur(5px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+                filter: blur(0);
+            }
+        }
+    </style>
+
+</head>
+<body>
+
+    <button>Gomsi Is Sorry</button>
+
+    <script>
+        let btn = document.querySelector("button");
+
+        btn.addEventListener("click", () => {
+            let p = document.createElement("p");
+            p.textContent = "Sorry Baccha 🙇‍♂️🙏😭";
+            document.body.appendChild(p);
+        });
+    </script>
+
+</body>
+</html>

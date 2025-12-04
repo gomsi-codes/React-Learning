@@ -5,6 +5,19 @@
     justify-content: space-between;
     background-color: #f0f4f9;
     padding: 25px 15px;
+    width: 70px;
+    transition: width 0.3s ease;
+    overflow: hidden;
+}
+.sidebar-extended{
+    width: 230px;
+}
+.sidebar p{
+    opacity: 0;
+    transition: opacity 0.2s ease;
+}
+.sidebar-extended p{
+    opacity: 1;
 }
 
 .sidebar img{
