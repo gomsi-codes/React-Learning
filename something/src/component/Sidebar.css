@@ -1,0 +1,80 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 70px;                 /* collapsed width */
+  height: 100vh;
+  background: hsla(193, 67%, 33%, 0.12);
+  border-right: 1px solid #ccc;
+  position: fixed;
+  top: 70px;
+  left: 0;
+  padding: 20px 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;   /* distributes top and bottom */
+  transition: width 0.3s ease;      /* smooth expand */
+  overflow: hidden;                 /* hide text when collapsed */
+  z-index: 999;
+}
+
+/* When extended is true, add this class in React */
+.sidebar.expanded {
+  width: 200px;               /* expanded width */
+}
+
+/* TOP + BOTTOM WRAPPERS */
+.top,
+.bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* LINKS */
+.sidebar .menu-items a {
+  text-decoration: none;
+  color: #333;
+  font-size: 1.05rem;
+  border-radius: 8px;
+  font-weight: 500;
+  opacity: 0;
+  transform: translateX(-10px);
+  transition: 0.25s ease;
+}
+
+/* When extended, show links */
+.sidebar.expanded a {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.sidebar a:hover {
+  color: #d0421b;
+}
+
+/* ICONS */
+.sidebar img {
+  width: 25px;
+  height: 25px;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.sidebar img:hover {
+  transform: scale(1.1);
+  filter: brightness(1.2);
+}
+
+/* Bottom settings icon */
+.bottom img {
+  opacity: 0.8;
+}
+
+.bottom img:hover {
+  opacity: 1;
+}

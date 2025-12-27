@@ -78,7 +78,7 @@ export const useGameLogic = (cardValues) => {
               } else{
                 return c;
               }
-            })
+            })                        
           );
           setFlippedCards([])
           setIsLocked(false);

@@ -10,7 +10,7 @@ function Main() {
         </div>
         <div className="main-container">
             <div className="greet">
-                <p><span>Hello, Dev.</span></p>
+                <p><span>Hello, gandu.</span></p>
                 <p>How can i help you today</p>
             </div>
             <div className="cards">

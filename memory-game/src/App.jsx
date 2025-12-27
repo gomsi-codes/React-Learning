@@ -10,10 +10,9 @@ const cardValues = [
 ]
 
 function App() {
- const {cards, score, moves, isGameComplete, initializeGame, handleCardClick} = useGameLogic(cardValues);
+ const {cards, score, moves, isGameComplete, initializeGame, handleCardClick}  = useGameLogic(cardValues);
 
   return (
-    <>
     <div className="app">
       <GameHeader score={score} moves={moves} onReset={initializeGame} />
 
@@ -25,7 +24,6 @@ function App() {
         ))}
       </div>
     </div>
-    </>
   )
 }
 
